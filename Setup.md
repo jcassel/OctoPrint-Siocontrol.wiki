@@ -11,8 +11,8 @@ Before you plug in your IO device, you should ensure that you can connect to you
 ## Configuration
 
 ### Serial Connection
-![Connection and integrations](Assets/img/SettingsExampleConn.PNG)
-							   
+![Connection and integrations](https://github.com/jcassel/OctoPrint-Siocontrol/blob/main/Assets/img/SettingsExampleConn.PNG?raw=true)
+		   
 
 Configure the Serial Port Details. (Enter the settings dialog for the SIOControl PlugIn) 
 - Port Path(Linux) or Port Name(Windows). You may need to hit refresh to see the new port for your IO. 
@@ -22,7 +22,7 @@ Configure the Serial Port Details. (Enter the settings dialog for the SIOControl
 Save these settings check in the lower left navigation pain. It should now say "Connected". If not you may not have put in the correct connection details. You can now reopen the SIO setting and assign the rest of the details as needed. 
 
 ### Integrations 
-![Integrations](Assets/img/SettingsExampleIntegrations.PNG)
+![Integrations](https://github.com/jcassel/OctoPrint-Siocontrol/blob/main/Assets/img/SettingsExampleIntegrations.PNG)
 
 Simple selections for integrations (Optional)
 - Enable and select IO point for PSU Control Sub Plugin.
@@ -31,7 +31,7 @@ Simple selections for integrations (Optional)
 
 
 ### IO Configuration
-![IO Configuration](Assets/img/SettingsExampleIOConfig.PNG)
+![IO Configuration](https://github.com/jcassel/OctoPrint-Siocontrol/blob/main/Assets/img/SettingsExampleIOConfig.PNG)
 
 
 As you add SIO configurations they will appear on the side bar for interaction and monitoring:
@@ -59,7 +59,7 @@ Navigate to the OctoPrint Settings GCODE Scripts dialog, as seen in this image. 
 
 "After print job is paused" and "Before print job is resumed"
 
-![GCodeScript](Assets/img/GCodeScriptDialogFR1.PNG)
+![GCodeScript](https://github.com/jcassel/OctoPrint-Siocontrol/blob/main/Assets/img/GCodeScriptDialogFR1.PNG)
 
 __In the After print job is paused script section, enter this script.__ 
 
