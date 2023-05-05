@@ -1,7 +1,7 @@
 # OctoPrint-SIOControl
 The Serial IO Control OctoPrint plugin, Adds a sidebar with on/off buttons for controlling of Outputs and monitoring of Inputs. It is also a SubPlugin for integration with PSU control, incorporates a physical EStop and simple Filament runout sensor. Serves as an alternative IO control for users that are not using a Raspberry Pi or other device that can take advantage local IO. Requires a Microcontroller as the IO.
 
-![sidebar view](Assets/img/SideBarExample.PNG)
+![sidebar view](https://github.com/jcassel/OctoPrint-Siocontrol/blob/main/Assets/img/SideBarExample.PNG)
 
 With the Serial IO Control and an inexpensive Micro controller you can add Serial IO 
 to any OctoPrint instance. Use a micro controller like the 
