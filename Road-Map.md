@@ -7,14 +7,14 @@ It should also be known that this roadmap is a combined roadmap for the SIOContr
 
 ## Current in progress work
 
-* Refactoring of the settings UI. Separating connection settings, the integrations settings and the general IO settings into Tabs. 
-* Creating new feature to allow any IO point to have its button added to the Navigation bar. This is a new option in the General IOs configuration. 
+* Refactoring of the settings UI. Separating connection settings, the integrations settings and the general IO settings into Tabs.(Completed in release 0.6.5)
+* Creating new feature to allow any IO point to have its button added to the Navigation bar. This is a new option in the General IOs configuration.(Completed in release 0.6.5) 
 * Adding feature for action scripts triggered by IO state change. 
 
 ## Planned future features 
 
 ### Firmware updates
-* Adding Web interface for esp8266 and esp32 that can be used to configure IO point types. 
+* Adding Web interface for esp8266 and esp32 that can be used to configure IO point types. (Completed in firmware versions 1.0.9 ESPF12 and ESP32WRM_Relay_X2)
 * Adding Web API to control IO for exp8266 and esp32. This will allow for the same level of control that is currently available through the serial interface.
 * Support for Analog input read / display value
 * Support for Analog output write / display setting value
