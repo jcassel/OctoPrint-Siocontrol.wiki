@@ -9,7 +9,7 @@ It should also be known that this roadmap is a combined roadmap for the SIOContr
 
 * Refactoring of the settings UI. Separating connection settings, the integrations settings and the general IO settings into Tabs. _(Completed in release 0.6.5)_
 * Creating new feature to allow any IO point to have its button added to the Navigation bar. This is a new option in the General IOs configuration. _(Completed in release 0.6.5)_ 
-* Adding feature for action scripts triggered by IO state change. 
+* Adding feature for action scripts triggered by IO state change. _(Targeted in SIO Reaction Sub PlugIn)_
 
 ## Planned future features 
 
@@ -22,7 +22,7 @@ It should also be known that this roadmap is a combined roadmap for the SIOContr
 
 ### PlugIn updates
 * Documentation on Web api available though OctoPrint. 
-* Sub-PlugIn interface
+* Sub-PlugIn interface _(Completed in V1.0.0 02-2024)_ 
 * Add closed loop temperature control as a Sub-plugin
 * Add addressable LED control as a sub-plugin
 * Add temporal control as a sub-plugin
@@ -30,6 +30,6 @@ It should also be known that this roadmap is a combined roadmap for the SIOContr
 > * activate/deactivate at specific times
 * Add logging of IO activity with graphing as a Sub-plugin
 > * Analog IO (values), Digital values (states)
-* Support for 458 interface 
+* Support for 485 interface 
 
  
