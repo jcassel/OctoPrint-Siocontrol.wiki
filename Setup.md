@@ -31,8 +31,9 @@ Simple selections for integrations (Optional)
 
 
 ### IO Configuration
-![IO Configuration](https://github.com/jcassel/OctoPrint-Siocontrol/blob/main/Assets/img/SettingsExampleIOConfig.PNG)
+IO assignments are part of the firmware. Depending on what board you have and if you have changed the Firmware you can find the defaults listed in the firmware [wiki](https://github.com/jcassel/OctoPrint_SIOControl_Firmware/wiki).
 
+![IO Configuration](https://github.com/jcassel/OctoPrint-Siocontrol/blob/main/Assets/img/SettingsExampleIOConfig.PNG)
 
 As you add SIO configurations they will appear on the side bar for interaction and monitoring:
 - select icon using icon picker (or typing manually) for easy identification
